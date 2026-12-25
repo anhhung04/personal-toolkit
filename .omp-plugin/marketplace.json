@@ -138,7 +138,7 @@
       "keywords": ["redteam", "offensive", "pentest", "skills", "bugbounty"]
     },
     {
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "omp-bedrock-sso",
       "description": "AWS Bedrock models in omp with AWS SSO sign-in — model discovery, automatic aws sso login, cache-friendly Claude route and a monthly budget.",
       "source": {
