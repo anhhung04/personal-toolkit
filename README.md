@@ -56,6 +56,7 @@ chmod 600 ~/.ssh/id_ed25519
 | `tracecat` | public | Tracecat MCP + Agent Skills — workflows, actions, cases, tables, agent presets, Slack bots, workspace skill uploads (port of [TracecatHQ/tracecat-plugins](https://github.com/TracecatHQ/tracecat-plugins)) |
 | `pi-vuln-hunting` | **private** | Vulnerability hunting pipeline — inventory → audit swarm → live PoC validation → report |
 | `pi-osint` | public | OSINT / attack-surface skills — recon methodology, autopilot pipeline, cloud exposure, IdP recon |
+| `omp-bedrock-sso` | **private** | AWS Bedrock models with AWS SSO sign-in — Claude, Ergo and others, `/bedrock` commands, monthly budget |
 | `pi-red` | public | 79 offensive-security skills across 23 categories — web, AD, cloud, container, wireless, exploit-dev, fuzzing, crypto, forensics |
 
 ## Updating

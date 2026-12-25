@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Personal toolkit: Docker, IaC, OFX, Obsidian wiki, Tracecat automation, vulnerability hunting, patch-to-PoC diffing and OSINT skills.",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {
@@ -136,6 +136,22 @@
       "license": "MIT",
       "category": "security",
       "keywords": ["redteam", "offensive", "pentest", "skills", "bugbounty"]
+    },
+    {
+      "version": "0.1.0",
+      "name": "omp-bedrock-sso",
+      "description": "AWS Bedrock models in omp with AWS SSO sign-in — model discovery, automatic aws sso login, cache-friendly Claude route and a monthly budget.",
+      "source": {
+        "source": "url",
+        "url": "git@github.com:anhhung04/omp-bedrock-sso.git",
+        "ref": "main"
+      },
+      "author": { "name": "anhhung04" },
+      "homepage": "https://github.com/anhhung04/omp-bedrock-sso",
+      "repository": "git@github.com:anhhung04/omp-bedrock-sso.git",
+      "license": "MIT",
+      "category": "infrastructure",
+      "keywords": ["bedrock", "aws", "sso", "claude", "ergo", "provider"]
     }
   ]
 }
